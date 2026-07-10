@@ -24,9 +24,9 @@ namespace dev_module
     enum class dev_sig_e : uint16_t
     {
         // 0...32 reserved by default sigs
-        uSIGSTOP    = (uint16_t)ufo::sig_t::uSIGSTOP,
         uSIGINT     = (uint16_t)ufo::sig_t::uSIGINT,
         uSIGUSER    = (uint16_t)ufo::sig_t::uSIGUSR,
+        uSIGSTOP    = (uint16_t)ufo::sig_t::uSIGSTOP,
 
         /// 64...128
         dsACK_REQUEST = 64,
